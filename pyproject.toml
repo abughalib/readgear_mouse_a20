@@ -1,0 +1,9 @@
+[project]
+name = "readgear-mouse"
+version = "0.1.0"
+description = "RedGear A20 Linux HID remapping utility for experimenting with mouse button payloads."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "hidapi>=0.15.0",
+]
